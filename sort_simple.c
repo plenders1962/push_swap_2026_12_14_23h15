@@ -42,23 +42,23 @@ void	sort_simple(int *stack_a, int *stack_b, int *size, int *operations)
 		pa(stack_a, stack_b, size, operations);
 }
 
-void	sort_simple(int *stack_a, int *size, int *operations)
-{
-	int	i;
-	int	j;
+// void	sort_simple(int *stack_a, int *size, int *operations)
+// {
+// 	int	i;
+// 	int	j;
 
-	i = 0;
-	while (i < size[0] - 1)
-	{
-		j = 0;
-		while (j < size[0] - i - 1)
-		{
-			if (stack_a[0] > stack_a[1])
-				sa(stack_a, size, operations);
-			ra(stack_a, size, operations);
-			j++;
-		}
-		ra(stack_a, size, operations);
-		i++;
-	}
-}
+// 	i = 0;
+// 	while (i < size[0] - 1)
+// 	{
+// 		j = 0;
+// 		while (j < size[0] - i - 1)
+// 		{
+// 			if (stack_a[0] > stack_a[1])
+// 				sa(stack_a, size, operations);
+// 			ra(stack_a, size, operations);
+// 			j++;
+// 		}
+// 		ra(stack_a, size, operations);
+// 		i++;
+// 	}
+// }
