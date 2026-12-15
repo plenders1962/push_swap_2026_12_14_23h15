@@ -14,7 +14,7 @@
 
 void	put_operation(int *operations, int index)
 {
-	char *names[11];
+	char	*names[11];
 
 	names[0] = "sa\n";
 	names[1] = "sb\n";

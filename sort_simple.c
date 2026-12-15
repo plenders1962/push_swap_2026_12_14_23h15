@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   sort_simple.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: esiaudea <esiaudea@student.42.fr>          +#+  +:+       +#+        */
+/*   By: plenders <plenders@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/10 15:02:04 by esiaudea          #+#    #+#             */
-/*   Updated: 2026/12/14 23:29:52 by plenders         ###   ########.fr       */
+/*   Created: 2026/12/15 11:14:55 by plenders          #+#    #+#             */
+/*   Updated: 2026/12/15 11:14:58 by plenders         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
 
 void	sort_simple(int *stack_a, int *stack_b, int *size, int *operations)
 {
@@ -28,7 +27,7 @@ void	sort_simple(int *stack_a, int *stack_b, int *size, int *operations)
 				index--;
 			}
 		}
-		else 
+		else
 		{
 			while (index < size[0])
 			{
@@ -42,23 +41,24 @@ void	sort_simple(int *stack_a, int *stack_b, int *size, int *operations)
 		pa(stack_a, stack_b, size, operations);
 }
 
-// void	sort_simple(int *stack_a, int *size, int *operations)
-// {
-// 	int	i;
-// 	int	j;
+void	sort_simple2(int *stack_a, int *stack_b, int *size, int *operations)
+{
+	int	i;
+	int	j;
 
-// 	i = 0;
-// 	while (i < size[0] - 1)
-// 	{
-// 		j = 0;
-// 		while (j < size[0] - i - 1)
-// 		{
-// 			if (stack_a[0] > stack_a[1])
-// 				sa(stack_a, size, operations);
-// 			ra(stack_a, size, operations);
-// 			j++;
-// 		}
-// 		ra(stack_a, size, operations);
-// 		i++;
-// 	}
-// }
+	(void) stack_b;
+	i = 0;
+	while (i < size[0] - 1)
+	{
+		j = 0;
+		while (j < size[0] - i - 1)
+		{
+			if (stack_a[0] > stack_a[1])
+				sa(stack_a, size, operations);
+			ra(stack_a, size, operations);
+			j++;
+		}
+		ra(stack_a, size, operations);
+		i++;
+	}
+}

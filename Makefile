@@ -29,8 +29,14 @@ SRCS = push_swap.c \
        disorder.c \
        sort_simple.c \
        sort_medium.c \
+	   sort_medium2.c \
+	   sort_medium3.c \
+	   sort_medium3bis.c \
        sort_complex.c \
+	   sort_complex2.c \
 	   sort_utils.c \
+	   sort_utils2.c \
+	   sort_utils3.c \
        swap.c \
        push.c \
        rotate.c \

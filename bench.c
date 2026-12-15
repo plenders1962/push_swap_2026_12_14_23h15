@@ -70,8 +70,8 @@ static void	bench_operations(int *operations)
 
 void	print_bench(double score, int strategy, int adaptive, int *operations)
 {
-	int i;
-	int total;
+	int	i;
+	int	total;
 
 	i = 0;
 	total = 0;

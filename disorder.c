@@ -53,5 +53,3 @@ int	complexity_type(double disorder, int *options)
 		options[0] = 3;
 	return (options[0]);
 }
-
-

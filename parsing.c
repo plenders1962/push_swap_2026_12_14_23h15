@@ -41,7 +41,6 @@ static int	is_valid_number(char *str)
 	return (1);
 }
 
-
 int	parse_options(int argc, char **argv, int *options)
 {
 	int	i;
@@ -115,7 +114,6 @@ static int	convert_numbers(char **numbers, int *stack_a, int index)
 	return (index);
 }
 
-
 int	parse_numbers(char **argv, int *stack_a, int count)
 {
 	char	**numbers;
@@ -138,4 +136,3 @@ int	parse_numbers(char **argv, int *stack_a, int count)
 		return (-1);
 	return (0);
 }
-

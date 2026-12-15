@@ -36,24 +36,33 @@ double	disorder(int *tab, int count);
 int		complexity_type(double disorder, int *options);
 
 void	sort_simple(int *stack_a, int *stack_b, int *size, int *operations);
+void	sort_simple2(int *stack_a, int *stack_b, int *size, int *operations);
 
 void	sort_medium(int *stack_a, int *stack_b, int *size, int *operations);
+void	sort_medium2(int *stack_a, int *stack_b, int *size, int *operations);
+void	sort_medium3(int *stack_a, int *stack_b, int *size, int *operations);
 
 void	sort_complex(int **stack, int *size, int *operations);
+void	sort_complex2(int **stack, int *size, int *operations);
 
 int		indexmin(int *stack, int size);
 int		indexmax(int *stack, int size);
 int		wrong_sort(int *stack, int size);
-int		chunks_opt(int size);
 void	printf_stacks(int *stack_a, int *stack_b, int *size);
 void	printf_stack(int *stack, int size);
-void	ps_cpy(int *stack, int *tab, int size);
 int		cost_to_top(int index, int size);
 int		target_in_a(int *stack_a, int size_a, int value);
 int		target_in_b(int *stack_b, int size_b, int value);
 int		combined_cost(int cost_a, int cost_b);
-
-
+int		chunks_opt(int size);
+int		pl_min(int a, int b);
+int		pl_max(int a, int b);
+void	apply_strategy(int *strategy, int **stacks, int *size, int *operations);
+void	define_strategy(int *strategy, int cost_a, int cost_b);
+void	push_best_next_b(int index_in_b,
+			int **stacks, int *size, int *operations);
+int		cost_for_b(int **stacks, int *size, int index_in_b);
+int		find_best_next_b(int **stacks, int *size);
 
 void	sa(int *stack_a, int *size, int *operations);
 void	sb(int *stack_b, int *size, int *operations);

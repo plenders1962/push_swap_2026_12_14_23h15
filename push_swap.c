@@ -66,11 +66,11 @@ static void	init_sort(int **stack, int *size, int *options, int *operations)
 	adaptive = (options[0] == 0);
 	complexity_type(score, options);
 	if (options[0] == 1)
-		sort_simple(stack[0], stack[1], size, operations);
+		sort_simple2(stack[0], stack[1], size, operations);
 	else if (options[0] == 2)
-		sort_medium(stack[0], stack[1], size, operations);
+		sort_medium3(stack[0], stack[1], size, operations);
 	else if (options[0] == 3)
-		sort_complex(stack, size, operations);
+		sort_complex2(stack, size, operations);
 	if (options[1] == 1)
 		print_bench(score, options[0], adaptive, operations);
 }
@@ -111,9 +111,7 @@ int	main(int argc, char **argv)
 	if (count == -1)
 		return (1);
 	size[0] = count;
-	// print_stack(stack, size);
 	init_sort(stack, size, options, operations);
-	// print_stack(stack, size);
 	free_stacks(stack[0], stack[1]);
 	return (0);
 }
